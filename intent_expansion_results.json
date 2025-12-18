@@ -1,0 +1,13 @@
+{
+  "timestamp": "2025-12-09T00:14:21.557562",
+  "metrics": {
+    "total_messages": 200,
+    "total_clusters": 0,
+    "unclustered_messages": 0,
+    "proposed_intents": 0,
+    "current_primary_intents": 5,
+    "current_secondary_intents": 35
+  },
+  "proposals": [],
+  "sample_analyses": []
+}
